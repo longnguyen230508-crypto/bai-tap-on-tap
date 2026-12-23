@@ -1,0 +1,23 @@
+Họ tên
+Mã sinh viên
+Lớp
+Mã đề A
+
+Câu 1
+- trang có chữ nhưng mất mầu vì mầu chữ đang ở file style.css đang bị lỗi 404
+- code chuẩn là : < link href="css/style.css" rel="stylesheet">
+- nếu sửa mầu trong elements thì vẫn sửa được nhunngw chỉ ở trên máy nên nếu tải lại thì vẫn quay về như cũ
+- muốn lưu lâu dài thì em sẽ sửa ở thư mục gốc của trang web (css) rồi tải lại trang
+Câu 2
+<form action="/tim" method="get">
+  <label for="q">Từ khóa</label>
+  <input id="q" name="q" value="anh pho">
+  <input type="radio" name="buoi" value="sang" checked>
+  <input type="checkbox" name="tang" value="1">
+  <button>Tìm</button>
+</form>
+Câu 3
+- chữ a có màu: #008080
+    vì teal là xanh lam pha xanh lục đậm, class đã khai báo lớn hơn 
+- chữ b có mầu: #purple
+    vì đã khai báo mầu ở p
